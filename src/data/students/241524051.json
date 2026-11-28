@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T12:42:33.520Z",
+    "updatedAt": "2026-11-28T18:30:26.498Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 236,
-    "totalSubmissions": 656,
+    "totalSolved": 238,
+    "totalSubmissions": 659,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -246,6 +246,10 @@
         "tries": 1,
         "ac": 1
       },
+      "2026-11-28": {
+        "tries": 3,
+        "ac": 2
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -417,19 +421,19 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 336
+      "count": 339
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 96,
-      "totalSubmissions": 378,
-      "totalAcSubmissions": 96,
-      "uniqueProblemsSolved": 92,
+      "totalSolved": 98,
+      "totalSubmissions": 381,
+      "totalAcSubmissions": 98,
+      "uniqueProblemsSolved": 94,
       "languages": {
-        "C++20": 316,
+        "C++20": 319,
         "C": 61,
         "Java": 1
       },
@@ -665,9 +669,33 @@
         "2024-06-30": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-11-28": {
+          "tries": 3,
+          "ac": 2
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6346782",
+          "platform": "tlx",
+          "title": "XOR Pairs",
+          "category": "ICPC Jakarta 2021",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6346782",
+          "solvedAt": "2026-11-28T14:57:22.560Z"
+        },
+        {
+          "id": "tlx-6346572",
+          "platform": "tlx",
+          "title": "Uniform Maker",
+          "category": "ICPC Jakarta 2021",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6346572",
+          "solvedAt": "2026-11-28T13:40:55.778Z"
+        },
         {
           "id": "tlx-6286212",
           "platform": "tlx",
@@ -2838,6 +2866,26 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6346782",
+      "platform": "tlx",
+      "title": "XOR Pairs",
+      "category": "ICPC Jakarta 2021",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6346782",
+      "solvedAt": "2026-11-28T14:57:22.560Z"
+    },
+    {
+      "id": "tlx-6346572",
+      "platform": "tlx",
+      "title": "Uniform Maker",
+      "category": "ICPC Jakarta 2021",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6346572",
+      "solvedAt": "2026-11-28T13:40:55.778Z"
+    },
     {
       "id": "lc-1794656070",
       "platform": "leetcode",

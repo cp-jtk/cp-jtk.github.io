@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T12:42:37.393Z",
+    "updatedAt": "2026-11-28T18:30:31.116Z",
     "version": "1",
     "studentNim": "251524112",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 144,
-    "totalSubmissions": 259,
+    "totalSolved": 145,
+    "totalSubmissions": 262,
     "activePlatforms": 2,
     "heatmap": {
       "2026-11-12": {
@@ -149,23 +149,27 @@
       "2026-03-03": {
         "tries": 20,
         "ac": 11
+      },
+      "2026-11-28": {
+        "tries": 3,
+        "ac": 1
       }
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 259
+      "count": 262
     }
   },
   "platforms": {
     "tlx": {
       "handle": "haafiznayyara",
       "url": "https://tlx.toki.id/profiles/haafiznayyara",
-      "totalSolved": 144,
-      "totalSubmissions": 259,
-      "totalAcSubmissions": 144,
-      "uniqueProblemsSolved": 115,
+      "totalSolved": 145,
+      "totalSubmissions": 262,
+      "totalAcSubmissions": 145,
+      "uniqueProblemsSolved": 116,
       "languages": {
-        "C++20": 259
+        "C++20": 262
       },
       "dailyCalendar": {
         "2026-11-12": {
@@ -303,9 +307,23 @@
         "2026-03-03": {
           "tries": 20,
           "ac": 11
+        },
+        "2026-11-28": {
+          "tries": 3,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6346739",
+          "platform": "tlx",
+          "title": "A. Nihilation",
+          "category": "ICPC Jakarta 2025",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6346739",
+          "solvedAt": "2026-11-28T14:30:40.688Z"
+        },
         {
           "id": "tlx-6295785",
           "platform": "tlx",
@@ -1490,6 +1508,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6346739",
+      "platform": "tlx",
+      "title": "A. Nihilation",
+      "category": "ICPC Jakarta 2025",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6346739",
+      "solvedAt": "2026-11-28T14:30:40.688Z"
+    },
     {
       "id": "tlx-6295785",
       "platform": "tlx",

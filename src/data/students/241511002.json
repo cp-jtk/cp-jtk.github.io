@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T12:42:33.733Z",
+    "updatedAt": "2026-11-28T18:30:26.465Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 718,
+    "totalSolved": 719,
     "totalSubmissions": 1343,
     "activePlatforms": 3,
     "heatmap": {
@@ -406,6 +406,10 @@
         "tries": 2,
         "ac": 2
       },
+      "2026-11-28": {
+        "tries": 1,
+        "ac": 1
+      },
       "2026-08-25": {
         "tries": 1,
         "ac": 0
@@ -585,9 +589,9 @@
       "handle": "aycaaa",
       "url": "https://tlx.toki.id/profiles/aycaaa",
       "totalSubmissions": 941,
-      "totalSolved": 486,
-      "uniqueProblemsSolved": 235,
-      "totalAcSubmissions": 486,
+      "totalSolved": 487,
+      "uniqueProblemsSolved": 236,
+      "totalAcSubmissions": 487,
       "languages": {
         "C++20": 388,
         "Pascal": 5,
@@ -988,9 +992,23 @@
         "2026-11-27": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-11-28": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6346772",
+          "platform": "tlx",
+          "title": "Maxdifficent Group",
+          "category": "ICPC Jakarta 2021",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6346772",
+          "solvedAt": "2026-11-28T14:50:01.997Z"
+        },
         {
           "id": "tlx-6343842",
           "platform": "tlx",
@@ -8141,6 +8159,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6346772",
+      "platform": "tlx",
+      "title": "Maxdifficent Group",
+      "category": "ICPC Jakarta 2021",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6346772",
+      "solvedAt": "2026-11-28T14:50:01.997Z"
+    },
     {
       "id": "tlx-6343842",
       "platform": "tlx",
