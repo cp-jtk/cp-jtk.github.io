@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-29T12:44:29.949Z",
+    "updatedAt": "2026-11-29T18:32:33.283Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -410,6 +410,10 @@
         "tries": 2,
         "ac": 2
       },
+      "2026-11-29": {
+        "tries": 3,
+        "ac": 0
+      },
       "2026-08-25": {
         "tries": 1,
         "ac": 0
@@ -590,7 +594,7 @@
       "url": "https://tlx.toki.id/profiles/aycaaa",
       "totalSubmissions": 941,
       "totalSolved": 487,
-      "uniqueProblemsSolved": 236,
+      "uniqueProblemsSolved": 233,
       "totalAcSubmissions": 487,
       "languages": {
         "C++20": 388,
@@ -996,6 +1000,10 @@
         "2026-11-28": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-11-29": {
+          "tries": 3,
+          "ac": 0
         }
       },
       "recentSolved": [
