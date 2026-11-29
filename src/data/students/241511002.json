@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T18:30:26.465Z",
+    "updatedAt": "2026-11-29T00:34:27.923Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 719,
+    "totalSolved": 720,
     "totalSubmissions": 1343,
     "activePlatforms": 3,
     "heatmap": {
@@ -407,8 +407,8 @@
         "ac": 2
       },
       "2026-11-28": {
-        "tries": 1,
-        "ac": 1
+        "tries": 2,
+        "ac": 2
       },
       "2026-08-25": {
         "tries": 1,
@@ -581,7 +581,7 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 600
+      "count": 601
     }
   },
   "platforms": {
@@ -6427,9 +6427,9 @@
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
       "ranking": 1124194,
-      "totalSolved": 160,
+      "totalSolved": 161,
       "easySolved": 67,
-      "mediumSolved": 72,
+      "mediumSolved": 73,
       "hardSolved": 21,
       "dailyCalendar": {
         "2026-11-11": {
@@ -6551,9 +6551,23 @@
         "2026-11-27": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-11-28": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "lc-1795909240",
+          "platform": "leetcode",
+          "title": "Maximum Number of Items From Sale II",
+          "category": "Array",
+          "language": "C++20",
+          "difficulty": "Medium",
+          "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+          "solvedAt": "2026-11-28T23:40:40.000Z"
+        },
         {
           "id": "lc-1795752456",
           "platform": "leetcode",
@@ -8159,6 +8173,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "lc-1795909240",
+      "platform": "leetcode",
+      "title": "Maximum Number of Items From Sale II",
+      "category": "Array",
+      "language": "C++20",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "solvedAt": "2026-11-28T23:40:40.000Z"
+    },
     {
       "id": "tlx-6346772",
       "platform": "tlx",
