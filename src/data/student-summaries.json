@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:32:38.565Z",
+  "updatedAt": "2026-11-30T00:39:21.074Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-11-29T18:32:34.229Z",
+      "updatedAt": "2026-11-30T00:39:16.452Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-11-29T18:32:37.545Z",
+      "updatedAt": "2026-11-30T00:39:19.901Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-11-29T18:32:37.536Z",
+      "updatedAt": "2026-11-30T00:39:19.966Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-11-29T18:32:38.282Z",
+      "updatedAt": "2026-11-30T00:39:20.732Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-11-29T18:32:38.560Z",
+      "updatedAt": "2026-11-30T00:39:21.068Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 145,
       "totalSubmissions": 262,
       "lastSolvedAt": "2026-11-28T14:30:40.688Z",
-      "updatedAt": "2026-11-29T18:32:37.507Z",
+      "updatedAt": "2026-11-30T00:39:19.971Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 720,
       "totalSubmissions": 1343,
       "lastSolvedAt": "2026-11-28T23:40:40.000Z",
-      "updatedAt": "2026-11-29T18:32:33.283Z",
+      "updatedAt": "2026-11-30T00:39:15.309Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -239,15 +239,15 @@
       "kelas": "3B-D4",
       "aktif": true,
       "totalSolved": 238,
-      "totalSubmissions": 665,
+      "totalSubmissions": 668,
       "lastSolvedAt": "2026-11-28T14:57:22.560Z",
-      "updatedAt": "2026-11-29T18:32:33.572Z",
+      "updatedAt": "2026-11-30T00:39:15.338Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
           "handle": "fnsd",
           "solved": 98,
-          "submissions": 387,
+          "submissions": 390,
           "rating": 0
         },
         "codeforces": {

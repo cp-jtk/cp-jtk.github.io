@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-29T18:32:33.572Z",
+    "updatedAt": "2026-11-30T00:39:15.338Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -11,7 +11,7 @@
   },
   "overview": {
     "totalSolved": 238,
-    "totalSubmissions": 665,
+    "totalSubmissions": 668,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -254,6 +254,10 @@
         "tries": 5,
         "ac": 0
       },
+      "2026-11-30": {
+        "tries": 3,
+        "ac": 0
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -425,7 +429,7 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 345
+      "count": 348
     }
   },
   "platforms": {
@@ -433,11 +437,11 @@
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
       "totalSolved": 98,
-      "totalSubmissions": 387,
+      "totalSubmissions": 390,
       "totalAcSubmissions": 98,
-      "uniqueProblemsSolved": 93,
+      "uniqueProblemsSolved": 94,
       "languages": {
-        "C++20": 325,
+        "C++20": 328,
         "C": 61,
         "Java": 1
       },
@@ -680,6 +684,10 @@
         },
         "2026-11-29": {
           "tries": 5,
+          "ac": 0
+        },
+        "2026-11-30": {
+          "tries": 3,
           "ac": 0
         }
       },
