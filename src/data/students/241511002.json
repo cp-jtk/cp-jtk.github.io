@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T13:46:35.451Z",
+    "updatedAt": "2026-12-01T19:40:15.662Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 721,
+    "totalSolved": 726,
     "totalSubmissions": 1343,
     "activePlatforms": 3,
     "heatmap": {
@@ -415,8 +415,8 @@
         "ac": 0
       },
       "2026-12-01": {
-        "tries": 1,
-        "ac": 1
+        "tries": 8,
+        "ac": 7
       },
       "2026-08-25": {
         "tries": 1,
@@ -589,7 +589,7 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 602
+      "count": 601
     }
   },
   "platforms": {
@@ -597,13 +597,13 @@
       "handle": "aycaaa",
       "url": "https://tlx.toki.id/profiles/aycaaa",
       "totalSubmissions": 941,
-      "totalSolved": 488,
-      "uniqueProblemsSolved": 235,
-      "totalAcSubmissions": 488,
+      "totalSolved": 492,
+      "uniqueProblemsSolved": 236,
+      "totalAcSubmissions": 492,
       "languages": {
-        "C++20": 389,
-        "Pascal": 4,
-        "C": 2,
+        "C": 3,
+        "C++20": 387,
+        "Pascal": 5,
         "C++17": 2,
         "C++11": 2,
         "Rust": 1
@@ -1010,11 +1010,51 @@
           "ac": 0
         },
         "2026-12-01": {
-          "tries": 1,
-          "ac": 1
+          "tries": 7,
+          "ac": 6
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6352394",
+          "platform": "tlx",
+          "title": "Equiangular Hexacontaheptagon",
+          "category": "ICPC Jakarta 2026",
+          "language": "C",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6352394",
+          "solvedAt": "2026-12-01T16:09:57.451Z"
+        },
+        {
+          "id": "tlx-6352385",
+          "platform": "tlx",
+          "title": "Grid Game V: Vengeance",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6352385",
+          "solvedAt": "2026-12-01T15:46:09.475Z"
+        },
+        {
+          "id": "tlx-6352238",
+          "platform": "tlx",
+          "title": "Surely Colourable",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6352238",
+          "solvedAt": "2026-12-01T14:22:53.918Z"
+        },
+        {
+          "id": "tlx-6352123",
+          "platform": "tlx",
+          "title": "Danse Macabre",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6352123",
+          "solvedAt": "2026-12-01T13:46:59.732Z"
+        },
         {
           "id": "tlx-6352058",
           "platform": "tlx",
@@ -6452,10 +6492,10 @@
     "leetcode": {
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
-      "ranking": 1118007,
-      "totalSolved": 161,
+      "ranking": 1118431,
+      "totalSolved": 162,
       "easySolved": 67,
-      "mediumSolved": 73,
+      "mediumSolved": 74,
       "hardSolved": 21,
       "dailyCalendar": {
         "2026-11-11": {
@@ -6581,9 +6621,23 @@
         "2026-11-28": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-12-01": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "lc-1796124395",
+          "platform": "leetcode",
+          "title": "Ugly Number III",
+          "category": "Math",
+          "language": "C++20",
+          "difficulty": "Medium",
+          "url": "https://leetcode.com/problems/ugly-number-iii/",
+          "solvedAt": "2026-12-01T11:26:35.000Z"
+        },
         {
           "id": "lc-1795909240",
           "platform": "leetcode",
@@ -8200,6 +8254,46 @@
   },
   "recentGlobalFeed": [
     {
+      "id": "tlx-6352394",
+      "platform": "tlx",
+      "title": "Equiangular Hexacontaheptagon",
+      "category": "ICPC Jakarta 2026",
+      "language": "C",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6352394",
+      "solvedAt": "2026-12-01T16:09:57.451Z"
+    },
+    {
+      "id": "tlx-6352385",
+      "platform": "tlx",
+      "title": "Grid Game V: Vengeance",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6352385",
+      "solvedAt": "2026-12-01T15:46:09.475Z"
+    },
+    {
+      "id": "tlx-6352238",
+      "platform": "tlx",
+      "title": "Surely Colourable",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6352238",
+      "solvedAt": "2026-12-01T14:22:53.918Z"
+    },
+    {
+      "id": "tlx-6352123",
+      "platform": "tlx",
+      "title": "Danse Macabre",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6352123",
+      "solvedAt": "2026-12-01T13:46:59.732Z"
+    },
+    {
       "id": "tlx-6352058",
       "platform": "tlx",
       "title": "How to Make Otoge Kyoku!",
@@ -8208,6 +8302,16 @@
       "difficulty": "-",
       "url": "https://tlx.toki.id/submissions/6352058",
       "solvedAt": "2026-12-01T13:26:11.662Z"
+    },
+    {
+      "id": "lc-1796124395",
+      "platform": "leetcode",
+      "title": "Ugly Number III",
+      "category": "Math",
+      "language": "C++20",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/ugly-number-iii/",
+      "solvedAt": "2026-12-01T11:26:35.000Z"
     },
     {
       "id": "lc-1795909240",
