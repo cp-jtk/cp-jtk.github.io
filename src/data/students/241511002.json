@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T08:00:51.187Z",
+    "updatedAt": "2026-12-01T13:46:35.451Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 720,
+    "totalSolved": 721,
     "totalSubmissions": 1343,
     "activePlatforms": 3,
     "heatmap": {
@@ -414,6 +414,10 @@
         "tries": 3,
         "ac": 0
       },
+      "2026-12-01": {
+        "tries": 1,
+        "ac": 1
+      },
       "2026-08-25": {
         "tries": 1,
         "ac": 0
@@ -585,7 +589,7 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 601
+      "count": 602
     }
   },
   "platforms": {
@@ -593,12 +597,12 @@
       "handle": "aycaaa",
       "url": "https://tlx.toki.id/profiles/aycaaa",
       "totalSubmissions": 941,
-      "totalSolved": 487,
-      "uniqueProblemsSolved": 233,
-      "totalAcSubmissions": 487,
+      "totalSolved": 488,
+      "uniqueProblemsSolved": 235,
+      "totalAcSubmissions": 488,
       "languages": {
-        "C++20": 388,
-        "Pascal": 5,
+        "C++20": 389,
+        "Pascal": 4,
         "C": 2,
         "C++17": 2,
         "C++11": 2,
@@ -1004,9 +1008,23 @@
         "2026-11-29": {
           "tries": 3,
           "ac": 0
+        },
+        "2026-12-01": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6352058",
+          "platform": "tlx",
+          "title": "How to Make Otoge Kyoku!",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6352058",
+          "solvedAt": "2026-12-01T13:26:11.662Z"
+        },
         {
           "id": "tlx-6346772",
           "platform": "tlx",
@@ -8181,6 +8199,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6352058",
+      "platform": "tlx",
+      "title": "How to Make Otoge Kyoku!",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6352058",
+      "solvedAt": "2026-12-01T13:26:11.662Z"
+    },
     {
       "id": "lc-1795909240",
       "platform": "leetcode",
