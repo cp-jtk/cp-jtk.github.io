@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-02T01:27:22.997Z",
+    "updatedAt": "2026-12-02T07:59:29.039Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 726,
+    "totalSolved": 729,
     "totalSubmissions": 1343,
     "activePlatforms": 3,
     "heatmap": {
@@ -418,6 +418,10 @@
         "tries": 8,
         "ac": 7
       },
+      "2026-12-02": {
+        "tries": 4,
+        "ac": 3
+      },
       "2026-08-25": {
         "tries": 1,
         "ac": 0
@@ -589,7 +593,7 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 601
+      "count": 602
     }
   },
   "platforms": {
@@ -597,16 +601,15 @@
       "handle": "aycaaa",
       "url": "https://tlx.toki.id/profiles/aycaaa",
       "totalSubmissions": 941,
-      "totalSolved": 492,
-      "uniqueProblemsSolved": 236,
-      "totalAcSubmissions": 492,
+      "totalSolved": 495,
+      "uniqueProblemsSolved": 237,
+      "totalAcSubmissions": 495,
       "languages": {
+        "C++20": 388,
         "C": 3,
-        "C++20": 387,
         "Pascal": 5,
         "C++17": 2,
-        "C++11": 2,
-        "Rust": 1
+        "C++11": 2
       },
       "dailyCalendar": {
         "2026-11-13": {
@@ -1012,9 +1015,43 @@
         "2026-12-01": {
           "tries": 7,
           "ac": 6
+        },
+        "2026-12-02": {
+          "tries": 4,
+          "ac": 3
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6353107",
+          "platform": "tlx",
+          "title": "Hymne Der Primzahl",
+          "category": "Arkavidia 9.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6353107",
+          "solvedAt": "2026-12-02T07:44:51.739Z"
+        },
+        {
+          "id": "tlx-6353041",
+          "platform": "tlx",
+          "title": "Bagahagasaga Kigivaga",
+          "category": "Arkavidia 9.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6353041",
+          "solvedAt": "2026-12-02T06:55:33.475Z"
+        },
+        {
+          "id": "tlx-6353008",
+          "platform": "tlx",
+          "title": "Belajar Bit",
+          "category": "Arkavidia 10.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6353008",
+          "solvedAt": "2026-12-02T06:30:33.749Z"
+        },
         {
           "id": "tlx-6352394",
           "platform": "tlx",
@@ -8253,6 +8290,36 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6353107",
+      "platform": "tlx",
+      "title": "Hymne Der Primzahl",
+      "category": "Arkavidia 9.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6353107",
+      "solvedAt": "2026-12-02T07:44:51.739Z"
+    },
+    {
+      "id": "tlx-6353041",
+      "platform": "tlx",
+      "title": "Bagahagasaga Kigivaga",
+      "category": "Arkavidia 9.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6353041",
+      "solvedAt": "2026-12-02T06:55:33.475Z"
+    },
+    {
+      "id": "tlx-6353008",
+      "platform": "tlx",
+      "title": "Belajar Bit",
+      "category": "Arkavidia 10.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6353008",
+      "solvedAt": "2026-12-02T06:30:33.749Z"
+    },
     {
       "id": "tlx-6352394",
       "platform": "tlx",
