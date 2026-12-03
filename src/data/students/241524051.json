@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-03T13:48:08.503Z",
+    "updatedAt": "2026-12-03T19:36:03.760Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 238,
-    "totalSubmissions": 668,
+    "totalSolved": 240,
+    "totalSubmissions": 669,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -258,6 +258,10 @@
         "tries": 3,
         "ac": 0
       },
+      "2026-12-03": {
+        "tries": 2,
+        "ac": 2
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -429,20 +433,20 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 348
+      "count": 350
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 98,
-      "totalSubmissions": 390,
-      "totalAcSubmissions": 98,
-      "uniqueProblemsSolved": 94,
+      "totalSolved": 100,
+      "totalSubmissions": 391,
+      "totalAcSubmissions": 100,
+      "uniqueProblemsSolved": 96,
       "languages": {
-        "C++20": 328,
-        "C": 61,
+        "C++20": 330,
+        "C": 60,
         "Java": 1
       },
       "dailyCalendar": {
@@ -689,9 +693,33 @@
         "2026-11-30": {
           "tries": 3,
           "ac": 0
+        },
+        "2026-12-03": {
+          "tries": 2,
+          "ac": 2
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6356501",
+          "platform": "tlx",
+          "title": "Danse Macabre",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6356501",
+          "solvedAt": "2026-12-03T17:01:06.256Z"
+        },
+        {
+          "id": "tlx-6356496",
+          "platform": "tlx",
+          "title": "How to Make Otoge Kyoku!",
+          "category": "ICPC Jakarta 2026",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6356496",
+          "solvedAt": "2026-12-03T16:48:16.344Z"
+        },
         {
           "id": "tlx-6346782",
           "platform": "tlx",
@@ -2611,7 +2639,7 @@
     "leetcode": {
       "handle": "finsider",
       "url": "https://leetcode.com/u/finsider",
-      "ranking": 2281776,
+      "ranking": 2282687,
       "totalSolved": 69,
       "easySolved": 32,
       "mediumSolved": 29,
@@ -2882,6 +2910,26 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6356501",
+      "platform": "tlx",
+      "title": "Danse Macabre",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6356501",
+      "solvedAt": "2026-12-03T17:01:06.256Z"
+    },
+    {
+      "id": "tlx-6356496",
+      "platform": "tlx",
+      "title": "How to Make Otoge Kyoku!",
+      "category": "ICPC Jakarta 2026",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6356496",
+      "solvedAt": "2026-12-03T16:48:16.344Z"
+    },
     {
       "id": "tlx-6346782",
       "platform": "tlx",
