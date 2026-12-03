@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-03T08:01:24.008Z",
+    "updatedAt": "2026-12-03T13:48:12.764Z",
     "version": "1",
     "studentNim": "251524112",
     "handles": {
@@ -11,7 +11,7 @@
   },
   "overview": {
     "totalSolved": 146,
-    "totalSubmissions": 264,
+    "totalSubmissions": 266,
     "activePlatforms": 2,
     "heatmap": {
       "2026-11-12": {
@@ -155,13 +155,13 @@
         "ac": 1
       },
       "2026-12-03": {
-        "tries": 2,
+        "tries": 4,
         "ac": 1
       }
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 264
+      "count": 266
     }
   },
   "platforms": {
@@ -169,11 +169,11 @@
       "handle": "haafiznayyara",
       "url": "https://tlx.toki.id/profiles/haafiznayyara",
       "totalSolved": 146,
-      "totalSubmissions": 264,
+      "totalSubmissions": 266,
       "totalAcSubmissions": 146,
       "uniqueProblemsSolved": 117,
       "languages": {
-        "C++20": 264
+        "C++20": 266
       },
       "dailyCalendar": {
         "2026-11-12": {
@@ -317,7 +317,7 @@
           "ac": 1
         },
         "2026-12-03": {
-          "tries": 2,
+          "tries": 4,
           "ac": 1
         }
       },
