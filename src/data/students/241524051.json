@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T01:51:12.178Z",
+    "updatedAt": "2026-12-04T06:55:07.600Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 240,
-    "totalSubmissions": 669,
+    "totalSolved": 243,
+    "totalSubmissions": 674,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -262,6 +262,10 @@
         "tries": 2,
         "ac": 2
       },
+      "2026-12-04": {
+        "tries": 3,
+        "ac": 3
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -433,20 +437,20 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 350
+      "count": 354
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 100,
-      "totalSubmissions": 391,
-      "totalAcSubmissions": 100,
-      "uniqueProblemsSolved": 96,
+      "totalSolved": 103,
+      "totalSubmissions": 396,
+      "totalAcSubmissions": 103,
+      "uniqueProblemsSolved": 99,
       "languages": {
-        "C++20": 330,
-        "C": 60,
+        "C++20": 334,
+        "C": 61,
         "Java": 1
       },
       "dailyCalendar": {
@@ -697,9 +701,43 @@
         "2026-12-03": {
           "tries": 2,
           "ac": 2
+        },
+        "2026-12-04": {
+          "tries": 3,
+          "ac": 3
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6357161",
+          "platform": "tlx",
+          "title": "Belajar Bit",
+          "category": "Arkavidia 10.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6357161",
+          "solvedAt": "2026-12-04T02:51:34.421Z"
+        },
+        {
+          "id": "tlx-6357094",
+          "platform": "tlx",
+          "title": "Forbidden Geometry",
+          "category": "Arkavidia 10.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6357094",
+          "solvedAt": "2026-12-04T02:27:40.445Z"
+        },
+        {
+          "id": "tlx-6357044",
+          "platform": "tlx",
+          "title": "Almost Passing",
+          "category": "Arkavidia 10.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6357044",
+          "solvedAt": "2026-12-04T02:13:08.677Z"
+        },
         {
           "id": "tlx-6356501",
           "platform": "tlx",
@@ -2910,6 +2948,36 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6357161",
+      "platform": "tlx",
+      "title": "Belajar Bit",
+      "category": "Arkavidia 10.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6357161",
+      "solvedAt": "2026-12-04T02:51:34.421Z"
+    },
+    {
+      "id": "tlx-6357094",
+      "platform": "tlx",
+      "title": "Forbidden Geometry",
+      "category": "Arkavidia 10.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6357094",
+      "solvedAt": "2026-12-04T02:27:40.445Z"
+    },
+    {
+      "id": "tlx-6357044",
+      "platform": "tlx",
+      "title": "Almost Passing",
+      "category": "Arkavidia 10.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6357044",
+      "solvedAt": "2026-12-04T02:13:08.677Z"
+    },
     {
       "id": "tlx-6356501",
       "platform": "tlx",
