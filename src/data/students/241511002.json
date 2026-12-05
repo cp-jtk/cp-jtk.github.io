@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-05T12:45:00.365Z",
+    "updatedAt": "2026-12-05T18:36:03.957Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 731,
-    "totalSubmissions": 1343,
+    "totalSolved": 735,
+    "totalSubmissions": 1347,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-13": {
@@ -513,6 +513,10 @@
       "2024-10-29": {
         "tries": 16,
         "ac": 10
+      },
+      "2026-12-05": {
+        "tries": 4,
+        "ac": 4
       },
       "2026-11-10": {
         "tries": 2,
@@ -5558,24 +5562,26 @@
     "codeforces": {
       "handle": "feeera",
       "url": "https://codeforces.com/profile/feeera",
-      "rating": 1874,
+      "rating": 1853,
       "maxRating": 1874,
       "rank": "expert",
       "maxRank": "expert",
-      "contestsCount": 5,
-      "totalSubmissions": 265,
-      "totalSolved": 72,
-      "totalAcSubmissions": 78,
+      "contestsCount": 6,
+      "totalSubmissions": 269,
+      "totalSolved": 76,
+      "totalAcSubmissions": 82,
       "tagsCount": {
+        "bitmasks": 4,
+        "brute force": 13,
+        "dp": 2,
+        "data structures": 2,
+        "math": 22,
+        "constructive algorithms": 3,
+        "greedy": 12,
         "binary search": 3,
-        "brute force": 11,
-        "greedy": 11,
         "implementation": 25,
         "two pointers": 3,
-        "bitmasks": 3,
-        "constructive algorithms": 2,
         "graphs": 3,
-        "math": 20,
         "games": 2,
         "communication": 1,
         "interactive": 1,
@@ -5584,9 +5590,7 @@
         "dfs and similar": 1,
         "fft": 1,
         "trees": 1,
-        "dp": 1,
         "geometry": 1,
-        "data structures": 1,
         "strings": 9,
         "*special": 1
       },
@@ -5607,7 +5611,7 @@
         "2600": 1
       },
       "languages": {
-        "C++23": 199,
+        "C++23": 203,
         "C++20": 65,
         "Rust": 1
       },
@@ -5739,9 +5743,57 @@
         "2026-11-24": {
           "tries": 6,
           "ac": 4
+        },
+        "2026-12-05": {
+          "tries": 4,
+          "ac": 4
         }
       },
       "recentSolved": [
+        {
+          "id": "cf-401004616",
+          "platform": "codeforces",
+          "title": "Drama (2294D)",
+          "category": "bitmasks",
+          "tags": ["bitmasks", "brute force", "dp"],
+          "language": "C++23",
+          "difficulty": "800",
+          "url": "https://codeforces.com/contest/2294/problem/D",
+          "solvedAt": "2026-12-05T16:24:50.000Z"
+        },
+        {
+          "id": "cf-400996374",
+          "platform": "codeforces",
+          "title": "Double Split Experiment (2294C)",
+          "category": "brute force",
+          "tags": ["brute force", "data structures", "math"],
+          "language": "C++23",
+          "difficulty": "800",
+          "url": "https://codeforces.com/contest/2294/problem/C",
+          "solvedAt": "2026-12-05T15:49:28.000Z"
+        },
+        {
+          "id": "cf-400993622",
+          "platform": "codeforces",
+          "title": "Koshary II (2294B)",
+          "category": "constructive algorithms",
+          "tags": ["constructive algorithms", "math"],
+          "language": "C++23",
+          "difficulty": "800",
+          "url": "https://codeforces.com/contest/2294/problem/B",
+          "solvedAt": "2026-12-05T15:39:42.000Z"
+        },
+        {
+          "id": "cf-400991928",
+          "platform": "codeforces",
+          "title": "Domino String (2294A)",
+          "category": "greedy",
+          "tags": ["greedy"],
+          "language": "C++23",
+          "difficulty": "800",
+          "url": "https://codeforces.com/contest/2294/problem/A",
+          "solvedAt": "2026-12-05T15:34:16.000Z"
+        },
         {
           "id": "cf-399728757",
           "platform": "codeforces",
@@ -8314,6 +8366,50 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "cf-401004616",
+      "platform": "codeforces",
+      "title": "Drama (2294D)",
+      "category": "bitmasks",
+      "tags": ["bitmasks", "brute force", "dp"],
+      "language": "C++23",
+      "difficulty": "800",
+      "url": "https://codeforces.com/contest/2294/problem/D",
+      "solvedAt": "2026-12-05T16:24:50.000Z"
+    },
+    {
+      "id": "cf-400996374",
+      "platform": "codeforces",
+      "title": "Double Split Experiment (2294C)",
+      "category": "brute force",
+      "tags": ["brute force", "data structures", "math"],
+      "language": "C++23",
+      "difficulty": "800",
+      "url": "https://codeforces.com/contest/2294/problem/C",
+      "solvedAt": "2026-12-05T15:49:28.000Z"
+    },
+    {
+      "id": "cf-400993622",
+      "platform": "codeforces",
+      "title": "Koshary II (2294B)",
+      "category": "constructive algorithms",
+      "tags": ["constructive algorithms", "math"],
+      "language": "C++23",
+      "difficulty": "800",
+      "url": "https://codeforces.com/contest/2294/problem/B",
+      "solvedAt": "2026-12-05T15:39:42.000Z"
+    },
+    {
+      "id": "cf-400991928",
+      "platform": "codeforces",
+      "title": "Domino String (2294A)",
+      "category": "greedy",
+      "tags": ["greedy"],
+      "language": "C++23",
+      "difficulty": "800",
+      "url": "https://codeforces.com/contest/2294/problem/A",
+      "solvedAt": "2026-12-05T15:34:16.000Z"
+    },
     {
       "id": "lc-1796227408",
       "platform": "leetcode",
