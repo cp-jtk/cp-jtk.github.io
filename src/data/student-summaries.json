@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:42:39.064Z",
+  "updatedAt": "2026-12-06T18:32:21.592Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-06T12:42:34.651Z",
+      "updatedAt": "2026-12-06T18:32:17.827Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-06T12:42:38.043Z",
+      "updatedAt": "2026-12-06T18:32:20.666Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-06T12:42:37.707Z",
+      "updatedAt": "2026-12-06T18:32:20.680Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-06T12:42:38.446Z",
+      "updatedAt": "2026-12-06T18:32:21.310Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-06T12:42:39.059Z",
+      "updatedAt": "2026-12-06T18:32:21.585Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 146,
       "totalSubmissions": 266,
       "lastSolvedAt": "2026-12-03T06:59:46.048Z",
-      "updatedAt": "2026-12-06T12:42:37.677Z",
+      "updatedAt": "2026-12-06T18:32:20.687Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 735,
       "totalSubmissions": 1347,
       "lastSolvedAt": "2026-12-05T16:24:50.000Z",
-      "updatedAt": "2026-12-06T12:42:33.852Z",
+      "updatedAt": "2026-12-06T18:32:16.910Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -228,7 +228,7 @@
           "handle": "fsaree",
           "solved": 163,
           "submissions": 137,
-          "ranking": 1106427
+          "ranking": 1106913
         }
       }
     },
@@ -241,7 +241,7 @@
       "totalSolved": 246,
       "totalSubmissions": 676,
       "lastSolvedAt": "2026-12-06T10:30:56.831Z",
-      "updatedAt": "2026-12-06T12:42:33.666Z",
+      "updatedAt": "2026-12-06T18:32:17.254Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -261,7 +261,7 @@
           "handle": "finsider",
           "solved": 69,
           "submissions": 20,
-          "ranking": 2284511
+          "ranking": 2285340
         }
       }
     }
