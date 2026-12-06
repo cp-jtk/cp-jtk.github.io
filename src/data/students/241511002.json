@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-06T06:49:27.598Z",
+    "updatedAt": "2026-12-06T12:42:33.852Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -5574,7 +5574,7 @@
         "bitmasks": 4,
         "brute force": 13,
         "dfs and similar": 2,
-        "dp": 2,
+        "dp": 3,
         "data structures": 2,
         "math": 22,
         "constructive algorithms": 3,
@@ -5766,7 +5766,7 @@
           "platform": "codeforces",
           "title": "Double Split Experiment (2294C)",
           "category": "brute force",
-          "tags": ["brute force", "data structures", "math"],
+          "tags": ["brute force", "data structures", "dp", "math"],
           "language": "C++23",
           "difficulty": "800",
           "url": "https://codeforces.com/contest/2294/problem/C",
@@ -8382,7 +8382,7 @@
       "platform": "codeforces",
       "title": "Double Split Experiment (2294C)",
       "category": "brute force",
-      "tags": ["brute force", "data structures", "math"],
+      "tags": ["brute force", "data structures", "dp", "math"],
       "language": "C++23",
       "difficulty": "800",
       "url": "https://codeforces.com/contest/2294/problem/C",

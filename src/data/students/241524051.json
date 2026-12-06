@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-06T06:49:27.455Z",
+    "updatedAt": "2026-12-06T12:42:33.666Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 243,
-    "totalSubmissions": 674,
+    "totalSolved": 246,
+    "totalSubmissions": 676,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -266,6 +266,10 @@
         "tries": 3,
         "ac": 3
       },
+      "2026-12-06": {
+        "tries": 4,
+        "ac": 3
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -437,19 +441,19 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 354
+      "count": 356
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 103,
-      "totalSubmissions": 396,
-      "totalAcSubmissions": 103,
-      "uniqueProblemsSolved": 99,
+      "totalSolved": 106,
+      "totalSubmissions": 398,
+      "totalAcSubmissions": 106,
+      "uniqueProblemsSolved": 102,
       "languages": {
-        "C++20": 334,
+        "C++20": 336,
         "C": 61,
         "Java": 1
       },
@@ -705,9 +709,43 @@
         "2026-12-04": {
           "tries": 3,
           "ac": 3
+        },
+        "2026-12-06": {
+          "tries": 4,
+          "ac": 3
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6364341",
+          "platform": "tlx",
+          "title": "Cross",
+          "category": "Arkavidia 11.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6364341",
+          "solvedAt": "2026-12-06T10:30:56.831Z"
+        },
+        {
+          "id": "tlx-6364340",
+          "platform": "tlx",
+          "title": "Inverse Again",
+          "category": "Arkavidia 11.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6364340",
+          "solvedAt": "2026-12-06T10:30:44.189Z"
+        },
+        {
+          "id": "tlx-6364337",
+          "platform": "tlx",
+          "title": "All You Need Is Love",
+          "category": "Arkavidia 11.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6364337",
+          "solvedAt": "2026-12-06T10:30:32.443Z"
+        },
         {
           "id": "tlx-6357161",
           "platform": "tlx",
@@ -2948,6 +2986,36 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6364341",
+      "platform": "tlx",
+      "title": "Cross",
+      "category": "Arkavidia 11.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6364341",
+      "solvedAt": "2026-12-06T10:30:56.831Z"
+    },
+    {
+      "id": "tlx-6364340",
+      "platform": "tlx",
+      "title": "Inverse Again",
+      "category": "Arkavidia 11.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6364340",
+      "solvedAt": "2026-12-06T10:30:44.189Z"
+    },
+    {
+      "id": "tlx-6364337",
+      "platform": "tlx",
+      "title": "All You Need Is Love",
+      "category": "Arkavidia 11.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6364337",
+      "solvedAt": "2026-12-06T10:30:32.443Z"
+    },
     {
       "id": "tlx-6357161",
       "platform": "tlx",
