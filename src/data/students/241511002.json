@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-06T00:37:18.832Z",
+    "updatedAt": "2026-12-06T06:49:27.598Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -5573,6 +5573,7 @@
       "tagsCount": {
         "bitmasks": 4,
         "brute force": 13,
+        "dfs and similar": 2,
         "dp": 2,
         "data structures": 2,
         "math": 22,
@@ -5587,7 +5588,6 @@
         "interactive": 1,
         "number theory": 4,
         "sortings": 5,
-        "dfs and similar": 1,
         "fft": 1,
         "trees": 1,
         "geometry": 1,
@@ -5755,7 +5755,7 @@
           "platform": "codeforces",
           "title": "Drama (2294D)",
           "category": "bitmasks",
-          "tags": ["bitmasks", "brute force", "dp"],
+          "tags": ["bitmasks", "brute force", "dfs and similar", "dp"],
           "language": "C++23",
           "difficulty": "800",
           "url": "https://codeforces.com/contest/2294/problem/D",
@@ -8371,7 +8371,7 @@
       "platform": "codeforces",
       "title": "Drama (2294D)",
       "category": "bitmasks",
-      "tags": ["bitmasks", "brute force", "dp"],
+      "tags": ["bitmasks", "brute force", "dfs and similar", "dp"],
       "language": "C++23",
       "difficulty": "800",
       "url": "https://codeforces.com/contest/2294/problem/D",
