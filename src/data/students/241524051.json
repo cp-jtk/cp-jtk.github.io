@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T00:37:12.349Z",
+    "updatedAt": "2026-12-07T07:08:12.937Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 246,
-    "totalSubmissions": 676,
+    "totalSolved": 247,
+    "totalSubmissions": 678,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-10": {
@@ -270,6 +270,10 @@
         "tries": 4,
         "ac": 3
       },
+      "2026-12-07": {
+        "tries": 1,
+        "ac": 1
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -441,19 +445,19 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 356
+      "count": 358
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 106,
-      "totalSubmissions": 398,
-      "totalAcSubmissions": 106,
-      "uniqueProblemsSolved": 102,
+      "totalSolved": 107,
+      "totalSubmissions": 400,
+      "totalAcSubmissions": 107,
+      "uniqueProblemsSolved": 103,
       "languages": {
-        "C++20": 336,
+        "C++20": 338,
         "C": 61,
         "Java": 1
       },
@@ -713,9 +717,23 @@
         "2026-12-06": {
           "tries": 4,
           "ac": 3
+        },
+        "2026-12-07": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6365441",
+          "platform": "tlx",
+          "title": "Hunting Stocks",
+          "category": "Arkavidia 11.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6365441",
+          "solvedAt": "2026-12-07T04:00:00.990Z"
+        },
         {
           "id": "tlx-6364341",
           "platform": "tlx",
@@ -2986,6 +3004,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6365441",
+      "platform": "tlx",
+      "title": "Hunting Stocks",
+      "category": "Arkavidia 11.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6365441",
+      "solvedAt": "2026-12-07T04:00:00.990Z"
+    },
     {
       "id": "tlx-6364341",
       "platform": "tlx",
