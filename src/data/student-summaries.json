@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:46:26.711Z",
+  "updatedAt": "2026-12-08T06:55:30.238Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-08T00:46:21.615Z",
+      "updatedAt": "2026-12-08T06:55:26.335Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-08T00:46:25.596Z",
+      "updatedAt": "2026-12-08T06:55:29.295Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-08T00:46:25.385Z",
+      "updatedAt": "2026-12-08T06:55:28.791Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-08T00:46:26.231Z",
+      "updatedAt": "2026-12-08T06:55:29.478Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-08T00:46:26.706Z",
+      "updatedAt": "2026-12-08T06:55:30.232Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 146,
       "totalSubmissions": 266,
       "lastSolvedAt": "2026-12-03T06:59:46.048Z",
-      "updatedAt": "2026-12-08T00:46:25.356Z",
+      "updatedAt": "2026-12-08T06:55:28.760Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 735,
       "totalSubmissions": 1347,
       "lastSolvedAt": "2026-12-05T16:24:50.000Z",
-      "updatedAt": "2026-12-08T00:46:20.724Z",
+      "updatedAt": "2026-12-08T06:55:25.576Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -241,7 +241,7 @@
       "totalSolved": 247,
       "totalSubmissions": 678,
       "lastSolvedAt": "2026-12-07T04:00:00.990Z",
-      "updatedAt": "2026-12-08T00:46:20.523Z",
+      "updatedAt": "2026-12-08T06:55:25.043Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
