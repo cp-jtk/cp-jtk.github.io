@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T12:56:55.312Z",
+    "updatedAt": "2026-12-08T18:43:39.324Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -11,7 +11,7 @@
   },
   "overview": {
     "totalSolved": 735,
-    "totalSubmissions": 1347,
+    "totalSubmissions": 1350,
     "activePlatforms": 3,
     "heatmap": {
       "2026-11-13": {
@@ -517,6 +517,10 @@
       "2026-12-05": {
         "tries": 4,
         "ac": 4
+      },
+      "2026-12-08": {
+        "tries": 3,
+        "ac": 0
       },
       "2026-11-10": {
         "tries": 2,
@@ -5567,7 +5571,7 @@
       "rank": "expert",
       "maxRank": "expert",
       "contestsCount": 6,
-      "totalSubmissions": 269,
+      "totalSubmissions": 272,
       "totalSolved": 76,
       "totalAcSubmissions": 82,
       "tagsCount": {
@@ -5611,7 +5615,7 @@
         "2600": 1
       },
       "languages": {
-        "C++23": 203,
+        "C++23": 206,
         "C++20": 65,
         "Rust": 1
       },
@@ -5747,6 +5751,10 @@
         "2026-12-05": {
           "tries": 4,
           "ac": 4
+        },
+        "2026-12-08": {
+          "tries": 3,
+          "ac": 0
         }
       },
       "recentSolved": [
@@ -6591,7 +6599,7 @@
     "leetcode": {
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
-      "ranking": 1106913,
+      "ranking": 1107950,
       "totalSolved": 163,
       "easySolved": 66,
       "mediumSolved": 76,
