@@ -6,7 +6,7 @@
   "aktif": true,
   "platforms": {
     "tlx": "kyuris",
-    "leetcode": null,
-    "codeforces": null
+    "leetcode": "kyuris",
+    "codeforces": "kyuris"
   }
 }
