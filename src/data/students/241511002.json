@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T18:47:15.928Z",
+    "updatedAt": "2026-12-10T01:04:42.025Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 735,
+    "totalSolved": 736,
     "totalSubmissions": 1350,
     "activePlatforms": 3,
     "heatmap": {
@@ -597,11 +597,15 @@
       "2026-11-26": {
         "tries": 1,
         "ac": 1
+      },
+      "2026-12-10": {
+        "tries": 1,
+        "ac": 1
       }
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 603
+      "count": 604
     }
   },
   "platforms": {
@@ -6600,9 +6604,9 @@
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
       "ranking": 1108542,
-      "totalSolved": 163,
+      "totalSolved": 164,
       "easySolved": 66,
-      "mediumSolved": 76,
+      "mediumSolved": 77,
       "hardSolved": 21,
       "dailyCalendar": {
         "2026-11-11": {
@@ -6736,9 +6740,23 @@
         "2026-12-02": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-12-10": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "lc-1796864113",
+          "platform": "leetcode",
+          "title": "Replace Elements in an Array",
+          "category": "Array",
+          "language": "C++20",
+          "difficulty": "Medium",
+          "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+          "solvedAt": "2026-12-10T00:55:13.000Z"
+        },
         {
           "id": "lc-1796227408",
           "platform": "leetcode",
@@ -8374,6 +8392,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "lc-1796864113",
+      "platform": "leetcode",
+      "title": "Replace Elements in an Array",
+      "category": "Array",
+      "language": "C++20",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "solvedAt": "2026-12-10T00:55:13.000Z"
+    },
     {
       "id": "cf-401004616",
       "platform": "codeforces",
