@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:58:02.329Z",
+  "updatedAt": "2026-12-11T07:24:35.340Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-11T00:57:57.388Z",
+      "updatedAt": "2026-12-11T07:24:29.857Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-11T00:58:00.698Z",
+      "updatedAt": "2026-12-11T07:24:33.567Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-11T00:58:00.518Z",
+      "updatedAt": "2026-12-11T07:24:33.384Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-11T00:58:01.287Z",
+      "updatedAt": "2026-12-11T07:24:34.224Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-11T00:58:01.447Z",
+      "updatedAt": "2026-12-11T07:24:34.391Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-11T00:58:02.324Z",
+      "updatedAt": "2026-12-11T07:24:35.335Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-11T00:58:01.448Z",
+      "updatedAt": "2026-12-11T07:24:34.392Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -241,7 +241,7 @@
       "totalSolved": 146,
       "totalSubmissions": 266,
       "lastSolvedAt": "2026-12-03T06:59:46.048Z",
-      "updatedAt": "2026-12-11T00:58:00.483Z",
+      "updatedAt": "2026-12-11T07:24:33.358Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -274,7 +274,7 @@
       "totalSolved": 736,
       "totalSubmissions": 1350,
       "lastSolvedAt": "2026-12-10T00:55:13.000Z",
-      "updatedAt": "2026-12-11T00:57:56.604Z",
+      "updatedAt": "2026-12-11T07:24:28.977Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -307,7 +307,7 @@
       "totalSolved": 247,
       "totalSubmissions": 678,
       "lastSolvedAt": "2026-12-07T04:00:00.990Z",
-      "updatedAt": "2026-12-11T00:57:56.284Z",
+      "updatedAt": "2026-12-11T07:24:28.615Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
