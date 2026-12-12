@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T07:06:31.527Z",
+    "updatedAt": "2026-12-12T12:51:36.905Z",
     "version": "1",
     "studentNim": "261524067",
     "handles": {
@@ -51,12 +51,12 @@
     },
     "leetcode": {
       "handle": "Riooooo__2007",
-      "url": "",
+      "url": "https://leetcode.com/u/Riooooo__2007",
       "totalSolved": 0,
       "totalSubmissions": 0,
       "recentSolved": [],
       "dailyCalendar": {},
-      "ranking": 0,
+      "ranking": 5000001,
       "easySolved": 0,
       "mediumSolved": 0,
       "hardSolved": 0

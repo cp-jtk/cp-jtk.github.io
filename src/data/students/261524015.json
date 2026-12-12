@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T07:06:29.974Z",
+    "updatedAt": "2026-12-12T12:51:35.157Z",
     "version": "1",
     "studentNim": "261524015",
     "handles": {
@@ -51,7 +51,7 @@
     },
     "leetcode": {
       "handle": "Upyyy",
-      "url": "",
+      "url": "https://leetcode.com/u/Upyyy",
       "totalSolved": 0,
       "totalSubmissions": 0,
       "recentSolved": [],

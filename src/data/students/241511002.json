@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T07:06:25.047Z",
+    "updatedAt": "2026-12-12T12:51:30.478Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 736,
+    "totalSolved": 737,
     "totalSubmissions": 1350,
     "activePlatforms": 3,
     "heatmap": {
@@ -601,11 +601,15 @@
       "2026-12-10": {
         "tries": 1,
         "ac": 1
+      },
+      "2026-12-12": {
+        "tries": 1,
+        "ac": 1
       }
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 604
+      "count": 605
     }
   },
   "platforms": {
@@ -6603,10 +6607,10 @@
     "leetcode": {
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
-      "ranking": 1102646,
-      "totalSolved": 164,
+      "ranking": 1096458,
+      "totalSolved": 165,
       "easySolved": 66,
-      "mediumSolved": 77,
+      "mediumSolved": 78,
       "hardSolved": 21,
       "dailyCalendar": {
         "2026-11-11": {
@@ -6744,9 +6748,23 @@
         "2026-12-10": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-12-12": {
+          "tries": 1,
+          "ac": 1
         }
       },
       "recentSolved": [
+        {
+          "id": "lc-1797056351",
+          "platform": "leetcode",
+          "title": "Maximum Product of Three Elements After One Replacement",
+          "category": "Array",
+          "language": "C++20",
+          "difficulty": "Medium",
+          "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+          "solvedAt": "2026-12-12T06:19:11.000Z"
+        },
         {
           "id": "lc-1796864113",
           "platform": "leetcode",
@@ -8392,6 +8410,16 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "lc-1797056351",
+      "platform": "leetcode",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "category": "Array",
+      "language": "C++20",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "solvedAt": "2026-12-12T06:19:11.000Z"
+    },
     {
       "id": "lc-1796864113",
       "platform": "leetcode",

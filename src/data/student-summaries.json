@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:06:31.529Z",
+  "updatedAt": "2026-12-12T12:51:37.040Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:25.932Z",
+      "updatedAt": "2026-12-12T12:51:32.046Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-12T07:06:29.390Z",
+      "updatedAt": "2026-12-12T12:51:34.959Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:29.974Z",
+      "updatedAt": "2026-12-12T12:51:35.157Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:29.406Z",
+      "updatedAt": "2026-12-12T12:51:34.974Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-12T07:06:30.197Z",
+      "updatedAt": "2026-12-12T12:51:36.016Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:30.762Z",
+      "updatedAt": "2026-12-12T12:51:36.264Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-12T07:06:31.285Z",
+      "updatedAt": "2026-12-12T12:51:36.978Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -241,7 +241,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:31.527Z",
+      "updatedAt": "2026-12-12T12:51:36.905Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -261,7 +261,7 @@
           "handle": "Riooooo__2007",
           "solved": 0,
           "submissions": 0,
-          "ranking": 0
+          "ranking": 5000001
         }
       }
     },
@@ -274,7 +274,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T07:06:31.292Z",
+      "updatedAt": "2026-12-12T12:51:36.916Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -307,7 +307,7 @@
       "totalSolved": 146,
       "totalSubmissions": 266,
       "lastSolvedAt": "2026-12-03T06:59:46.048Z",
-      "updatedAt": "2026-12-12T07:06:29.180Z",
+      "updatedAt": "2026-12-12T12:51:34.260Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -337,10 +337,10 @@
       "kelasHuruf": "A",
       "kelas": "3A-D3",
       "aktif": true,
-      "totalSolved": 736,
+      "totalSolved": 737,
       "totalSubmissions": 1350,
-      "lastSolvedAt": "2026-12-10T00:55:13.000Z",
-      "updatedAt": "2026-12-12T07:06:25.047Z",
+      "lastSolvedAt": "2026-12-12T06:19:11.000Z",
+      "updatedAt": "2026-12-12T12:51:30.478Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -358,9 +358,9 @@
         },
         "leetcode": {
           "handle": "fsaree",
-          "solved": 164,
+          "solved": 165,
           "submissions": 137,
-          "ranking": 1102646
+          "ranking": 1096458
         }
       }
     },
@@ -373,7 +373,7 @@
       "totalSolved": 247,
       "totalSubmissions": 678,
       "lastSolvedAt": "2026-12-07T04:00:00.990Z",
-      "updatedAt": "2026-12-12T07:06:24.806Z",
+      "updatedAt": "2026-12-12T12:51:31.127Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -393,7 +393,7 @@
           "handle": "finsider",
           "solved": 69,
           "submissions": 20,
-          "ranking": 2290448
+          "ranking": 2291368
         }
       }
     }

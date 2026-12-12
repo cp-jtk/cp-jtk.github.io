@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T07:06:24.806Z",
+    "updatedAt": "2026-12-12T12:51:31.127Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -2733,7 +2733,7 @@
     "leetcode": {
       "handle": "finsider",
       "url": "https://leetcode.com/u/finsider",
-      "ranking": 2290448,
+      "ranking": 2291368,
       "totalSolved": 69,
       "easySolved": 32,
       "mediumSolved": 29,
