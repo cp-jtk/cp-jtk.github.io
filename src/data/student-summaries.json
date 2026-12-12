@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:59:39.987Z",
+  "updatedAt": "2026-12-12T07:06:31.529Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T00:59:35.546Z",
+      "updatedAt": "2026-12-12T07:06:25.932Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-12T00:59:38.716Z",
+      "updatedAt": "2026-12-12T07:06:29.390Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -68,6 +68,39 @@
       }
     },
     {
+      "nim": "261524015",
+      "nama": "Luthfi Fadlan Mauludin",
+      "kelasHuruf": "A",
+      "kelas": "1A-D4",
+      "aktif": true,
+      "totalSolved": 0,
+      "totalSubmissions": 0,
+      "lastSolvedAt": null,
+      "updatedAt": "2026-12-12T07:06:29.974Z",
+      "sync": "empty",
+      "platforms": {
+        "tlx": {
+          "handle": "Upyyy",
+          "solved": 0,
+          "submissions": 0,
+          "rating": 0
+        },
+        "codeforces": {
+          "handle": "MasihPakaiNamaUpyyy",
+          "solved": 0,
+          "submissions": 0,
+          "rating": 0,
+          "rank": "unrated"
+        },
+        "leetcode": {
+          "handle": "Upyyy",
+          "solved": 0,
+          "submissions": 0,
+          "ranking": 0
+        }
+      }
+    },
+    {
       "nim": "261524021",
       "nama": "Muhammad Kaysan Iwara",
       "kelasHuruf": "A",
@@ -76,7 +109,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T00:59:38.334Z",
+      "updatedAt": "2026-12-12T07:06:29.406Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -109,7 +142,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-12T00:59:39.053Z",
+      "updatedAt": "2026-12-12T07:06:30.197Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -142,7 +175,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T00:59:39.413Z",
+      "updatedAt": "2026-12-12T07:06:30.762Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -175,7 +208,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-12T00:59:39.980Z",
+      "updatedAt": "2026-12-12T07:06:31.285Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -200,6 +233,39 @@
       }
     },
     {
+      "nim": "261524067",
+      "nama": "Caesario Faiz Ruhiyat",
+      "kelasHuruf": "C",
+      "kelas": "1C-D4",
+      "aktif": true,
+      "totalSolved": 0,
+      "totalSubmissions": 0,
+      "lastSolvedAt": null,
+      "updatedAt": "2026-12-12T07:06:31.527Z",
+      "sync": "empty",
+      "platforms": {
+        "tlx": {
+          "handle": "Riooooo__2007",
+          "solved": 0,
+          "submissions": 0,
+          "rating": 0
+        },
+        "codeforces": {
+          "handle": "Riooooo__2007",
+          "solved": 0,
+          "submissions": 0,
+          "rating": 0,
+          "rank": "unrated"
+        },
+        "leetcode": {
+          "handle": "Riooooo__2007",
+          "solved": 0,
+          "submissions": 0,
+          "ranking": 0
+        }
+      }
+    },
+    {
       "nim": "261524086",
       "nama": "Rama Aditya Putra",
       "kelasHuruf": "C",
@@ -208,7 +274,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-12T00:59:39.415Z",
+      "updatedAt": "2026-12-12T07:06:31.292Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -241,7 +307,7 @@
       "totalSolved": 146,
       "totalSubmissions": 266,
       "lastSolvedAt": "2026-12-03T06:59:46.048Z",
-      "updatedAt": "2026-12-12T00:59:38.289Z",
+      "updatedAt": "2026-12-12T07:06:29.180Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -274,7 +340,7 @@
       "totalSolved": 736,
       "totalSubmissions": 1350,
       "lastSolvedAt": "2026-12-10T00:55:13.000Z",
-      "updatedAt": "2026-12-12T00:59:34.752Z",
+      "updatedAt": "2026-12-12T07:06:25.047Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -307,7 +373,7 @@
       "totalSolved": 247,
       "totalSubmissions": 678,
       "lastSolvedAt": "2026-12-07T04:00:00.990Z",
-      "updatedAt": "2026-12-12T00:59:34.015Z",
+      "updatedAt": "2026-12-12T07:06:24.806Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
