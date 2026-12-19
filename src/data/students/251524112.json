@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-19T03:00:14.196Z",
+    "updatedAt": "2026-12-19T11:12:57.822Z",
     "version": "1",
     "studentNim": "251524112",
     "handles": {
@@ -10,8 +10,8 @@
     }
   },
   "overview": {
-    "totalSolved": 146,
-    "totalSubmissions": 266,
+    "totalSolved": 149,
+    "totalSubmissions": 270,
     "activePlatforms": 2,
     "heatmap": {
       "2026-11-12": {
@@ -157,23 +157,27 @@
       "2026-12-03": {
         "tries": 4,
         "ac": 1
+      },
+      "2026-12-19": {
+        "tries": 5,
+        "ac": 3
       }
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 266
+      "count": 270
     }
   },
   "platforms": {
     "tlx": {
       "handle": "haafiznayyara",
       "url": "https://tlx.toki.id/profiles/haafiznayyara",
-      "totalSolved": 146,
-      "totalSubmissions": 266,
-      "totalAcSubmissions": 146,
-      "uniqueProblemsSolved": 117,
+      "totalSolved": 149,
+      "totalSubmissions": 270,
+      "totalAcSubmissions": 149,
+      "uniqueProblemsSolved": 120,
       "languages": {
-        "C++20": 266
+        "C++20": 270
       },
       "dailyCalendar": {
         "2026-11-12": {
@@ -319,9 +323,43 @@
         "2026-12-03": {
           "tries": 4,
           "ac": 1
+        },
+        "2026-12-19": {
+          "tries": 5,
+          "ac": 3
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6393973",
+          "platform": "tlx",
+          "title": "Bebek Pak Dengklek dan Bu Dengklek",
+          "category": "OSN Informatika 2025",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6393973",
+          "solvedAt": "2026-12-19T10:01:26.562Z"
+        },
+        {
+          "id": "tlx-6393858",
+          "platform": "tlx",
+          "title": "XOR",
+          "category": "Arkavidia 4.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6393858",
+          "solvedAt": "2026-12-19T09:33:08.782Z"
+        },
+        {
+          "id": "tlx-6392717",
+          "platform": "tlx",
+          "title": "Kue Ulang Tahun",
+          "category": "Arkavidia 4.0 - Penyisihan CP",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6392717",
+          "solvedAt": "2026-12-19T05:40:52.277Z"
+        },
         {
           "id": "tlx-6355082",
           "platform": "tlx",
@@ -1526,6 +1564,36 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6393973",
+      "platform": "tlx",
+      "title": "Bebek Pak Dengklek dan Bu Dengklek",
+      "category": "OSN Informatika 2025",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6393973",
+      "solvedAt": "2026-12-19T10:01:26.562Z"
+    },
+    {
+      "id": "tlx-6393858",
+      "platform": "tlx",
+      "title": "XOR",
+      "category": "Arkavidia 4.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6393858",
+      "solvedAt": "2026-12-19T09:33:08.782Z"
+    },
+    {
+      "id": "tlx-6392717",
+      "platform": "tlx",
+      "title": "Kue Ulang Tahun",
+      "category": "Arkavidia 4.0 - Penyisihan CP",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6392717",
+      "solvedAt": "2026-12-19T05:40:52.277Z"
+    },
     {
       "id": "tlx-6355082",
       "platform": "tlx",
