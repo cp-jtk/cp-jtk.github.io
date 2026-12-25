@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-25T03:48:13.249Z",
+    "updatedAt": "2026-12-25T12:48:17.519Z",
     "version": "1",
     "studentNim": "241524051",
     "handles": {
@@ -10,7 +10,7 @@
     }
   },
   "overview": {
-    "totalSolved": 247,
+    "totalSolved": 255,
     "totalSubmissions": 678,
     "activePlatforms": 3,
     "heatmap": {
@@ -274,6 +274,10 @@
         "tries": 1,
         "ac": 1
       },
+      "2026-12-25": {
+        "tries": 16,
+        "ac": 8
+      },
       "2026-09-26": {
         "tries": 7,
         "ac": 4
@@ -445,21 +449,20 @@
     },
     "topLanguage": {
       "name": "C++20",
-      "count": 358
+      "count": 373
     }
   },
   "platforms": {
     "tlx": {
       "handle": "fnsd",
       "url": "https://tlx.toki.id/profiles/fnsd",
-      "totalSolved": 107,
+      "totalSolved": 115,
       "totalSubmissions": 400,
-      "totalAcSubmissions": 107,
-      "uniqueProblemsSolved": 103,
+      "totalAcSubmissions": 115,
+      "uniqueProblemsSolved": 108,
       "languages": {
-        "C++20": 338,
-        "C": 61,
-        "Java": 1
+        "C++20": 353,
+        "C": 47
       },
       "dailyCalendar": {
         "2026-11-10": {
@@ -721,9 +724,93 @@
         "2026-12-07": {
           "tries": 1,
           "ac": 1
+        },
+        "2026-12-25": {
+          "tries": 16,
+          "ac": 8
         }
       },
       "recentSolved": [
+        {
+          "id": "tlx-6406597",
+          "platform": "tlx",
+          "title": "Optimalisasi Paket Data",
+          "category": "GEMASTIK 2026 - Final Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406597",
+          "solvedAt": "2026-12-25T12:44:47.743Z"
+        },
+        {
+          "id": "tlx-6406588",
+          "platform": "tlx",
+          "title": "Nyalin Kode Teman",
+          "category": "GEMASTIK 2026 - Final Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406588",
+          "solvedAt": "2026-12-25T12:40:37.540Z"
+        },
+        {
+          "id": "tlx-6406523",
+          "platform": "tlx",
+          "title": "Hindari Dead Code",
+          "category": "GEMASTIK 2026 - Final Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406523",
+          "solvedAt": "2026-12-25T11:54:46.327Z"
+        },
+        {
+          "id": "tlx-6406503",
+          "platform": "tlx",
+          "title": "Artefak Kuno",
+          "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406503",
+          "solvedAt": "2026-12-25T11:17:59.368Z"
+        },
+        {
+          "id": "tlx-6406467",
+          "platform": "tlx",
+          "title": "Gantungan Kunci Gemastik",
+          "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406467",
+          "solvedAt": "2026-12-25T11:04:46.916Z"
+        },
+        {
+          "id": "tlx-6406464",
+          "platform": "tlx",
+          "title": "Frekuensi Pemancar",
+          "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406464",
+          "solvedAt": "2026-12-25T11:04:30.459Z"
+        },
+        {
+          "id": "tlx-6406462",
+          "platform": "tlx",
+          "title": "Dilema Sang Kesatria",
+          "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406462",
+          "solvedAt": "2026-12-25T11:04:20.253Z"
+        },
+        {
+          "id": "tlx-6406461",
+          "platform": "tlx",
+          "title": "Cari Kecocokan",
+          "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+          "language": "C++20",
+          "difficulty": "-",
+          "url": "https://tlx.toki.id/submissions/6406461",
+          "solvedAt": "2026-12-25T11:04:10.502Z"
+        },
         {
           "id": "tlx-6365441",
           "platform": "tlx",
@@ -2733,7 +2820,7 @@
     "leetcode": {
       "handle": "finsider",
       "url": "https://leetcode.com/u/finsider",
-      "ranking": 2302781,
+      "ranking": 2303459,
       "totalSolved": 69,
       "easySolved": 32,
       "mediumSolved": 29,
@@ -3004,6 +3091,86 @@
     }
   },
   "recentGlobalFeed": [
+    {
+      "id": "tlx-6406597",
+      "platform": "tlx",
+      "title": "Optimalisasi Paket Data",
+      "category": "GEMASTIK 2026 - Final Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406597",
+      "solvedAt": "2026-12-25T12:44:47.743Z"
+    },
+    {
+      "id": "tlx-6406588",
+      "platform": "tlx",
+      "title": "Nyalin Kode Teman",
+      "category": "GEMASTIK 2026 - Final Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406588",
+      "solvedAt": "2026-12-25T12:40:37.540Z"
+    },
+    {
+      "id": "tlx-6406523",
+      "platform": "tlx",
+      "title": "Hindari Dead Code",
+      "category": "GEMASTIK 2026 - Final Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406523",
+      "solvedAt": "2026-12-25T11:54:46.327Z"
+    },
+    {
+      "id": "tlx-6406503",
+      "platform": "tlx",
+      "title": "Artefak Kuno",
+      "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406503",
+      "solvedAt": "2026-12-25T11:17:59.368Z"
+    },
+    {
+      "id": "tlx-6406467",
+      "platform": "tlx",
+      "title": "Gantungan Kunci Gemastik",
+      "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406467",
+      "solvedAt": "2026-12-25T11:04:46.916Z"
+    },
+    {
+      "id": "tlx-6406464",
+      "platform": "tlx",
+      "title": "Frekuensi Pemancar",
+      "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406464",
+      "solvedAt": "2026-12-25T11:04:30.459Z"
+    },
+    {
+      "id": "tlx-6406462",
+      "platform": "tlx",
+      "title": "Dilema Sang Kesatria",
+      "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406462",
+      "solvedAt": "2026-12-25T11:04:20.253Z"
+    },
+    {
+      "id": "tlx-6406461",
+      "platform": "tlx",
+      "title": "Cari Kecocokan",
+      "category": "GEMASTIK 2026 - Penyisihan Pemrograman",
+      "language": "C++20",
+      "difficulty": "-",
+      "url": "https://tlx.toki.id/submissions/6406461",
+      "solvedAt": "2026-12-25T11:04:10.502Z"
+    },
     {
       "id": "tlx-6365441",
       "platform": "tlx",

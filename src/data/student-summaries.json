@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:48:19.432Z",
+  "updatedAt": "2026-12-25T12:48:25.091Z",
   "students": [
     {
       "nim": "261511014",
@@ -10,7 +10,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:14.097Z",
+      "updatedAt": "2026-12-25T12:48:18.729Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -43,7 +43,7 @@
       "totalSolved": 64,
       "totalSubmissions": 226,
       "lastSolvedAt": "2025-06-22T08:19:01.864Z",
-      "updatedAt": "2026-12-25T03:48:17.714Z",
+      "updatedAt": "2026-12-25T12:48:22.538Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -76,7 +76,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:18.017Z",
+      "updatedAt": "2026-12-25T12:48:23.225Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -109,7 +109,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:17.724Z",
+      "updatedAt": "2026-12-25T12:48:22.551Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -142,7 +142,7 @@
       "totalSolved": 7,
       "totalSubmissions": 5,
       "lastSolvedAt": "2026-11-14T13:15:17.377Z",
-      "updatedAt": "2026-12-25T03:48:18.407Z",
+      "updatedAt": "2026-12-25T12:48:23.393Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -175,7 +175,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:18.721Z",
+      "updatedAt": "2026-12-25T12:48:24.285Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -208,7 +208,7 @@
       "totalSolved": 37,
       "totalSubmissions": 41,
       "lastSolvedAt": "2026-11-19T14:47:49.761Z",
-      "updatedAt": "2026-12-25T03:48:19.426Z",
+      "updatedAt": "2026-12-25T12:48:24.690Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -241,7 +241,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:19.422Z",
+      "updatedAt": "2026-12-25T12:48:25.089Z",
       "sync": "empty",
       "platforms": {
         "tlx": {
@@ -274,7 +274,7 @@
       "totalSolved": 0,
       "totalSubmissions": 0,
       "lastSolvedAt": null,
-      "updatedAt": "2026-12-25T03:48:19.424Z",
+      "updatedAt": "2026-12-25T12:48:24.697Z",
       "sync": "unlinked",
       "platforms": {
         "tlx": {
@@ -307,7 +307,7 @@
       "totalSolved": 149,
       "totalSubmissions": 270,
       "lastSolvedAt": "2026-12-19T10:01:26.562Z",
-      "updatedAt": "2026-12-25T03:48:17.188Z",
+      "updatedAt": "2026-12-25T12:48:22.387Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -340,7 +340,7 @@
       "totalSolved": 747,
       "totalSubmissions": 1350,
       "lastSolvedAt": "2026-12-23T10:12:21.840Z",
-      "updatedAt": "2026-12-25T03:48:12.973Z",
+      "updatedAt": "2026-12-25T12:48:17.779Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
@@ -360,7 +360,7 @@
           "handle": "fsaree",
           "solved": 165,
           "submissions": 137,
-          "ranking": 1102396
+          "ranking": 1102762
         }
       }
     },
@@ -370,15 +370,15 @@
       "kelasHuruf": "B",
       "kelas": "3B-D4",
       "aktif": true,
-      "totalSolved": 247,
+      "totalSolved": 255,
       "totalSubmissions": 678,
-      "lastSolvedAt": "2026-12-07T04:00:00.990Z",
-      "updatedAt": "2026-12-25T03:48:13.249Z",
+      "lastSolvedAt": "2026-12-25T12:44:47.743Z",
+      "updatedAt": "2026-12-25T12:48:17.519Z",
       "sync": "ok",
       "platforms": {
         "tlx": {
           "handle": "fnsd",
-          "solved": 107,
+          "solved": 115,
           "submissions": 400,
           "rating": 0
         },
@@ -393,7 +393,7 @@
           "handle": "finsider",
           "solved": 69,
           "submissions": 20,
-          "ranking": 2302781
+          "ranking": 2303459
         }
       }
     }
