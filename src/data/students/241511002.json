@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T13:39:02.528Z",
+    "updatedAt": "2026-12-31T22:56:34.777Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -5723,12 +5723,13 @@
         "1400": 1,
         "1500": 1,
         "1600": 1,
-        "1700": 2,
+        "1700": 1,
         "1800": 1,
+        "1900": 1,
         "2100": 1,
         "2200": 1,
-        "2300": 1,
-        "2600": 1
+        "2400": 1,
+        "2700": 1
       },
       "languages": {
         "C++23": 206,
@@ -5881,7 +5882,7 @@
           "category": "bitmasks",
           "tags": ["bitmasks", "brute force", "dfs and similar", "dp"],
           "language": "C++23",
-          "difficulty": "1700",
+          "difficulty": "1800",
           "url": "https://codeforces.com/contest/2294/problem/D",
           "solvedAt": "2026-12-05T16:24:50.000Z"
         },
@@ -6034,7 +6035,7 @@
           "title": "How Long Until Nothing Remains? (2256F)",
           "category": "binary search",
           "language": "C++20",
-          "difficulty": "2300",
+          "difficulty": "2400",
           "url": "https://codeforces.com/contest/2256/problem/F",
           "solvedAt": "2026-08-09T16:05:45.000Z",
           "tags": ["binary search", "bitmasks", "greedy", "math"]
@@ -6111,7 +6112,7 @@
           "title": "4-beauty (2253F)",
           "category": "bitmasks",
           "language": "C++20",
-          "difficulty": "2600",
+          "difficulty": "2700",
           "url": "https://codeforces.com/contest/2253/problem/F",
           "solvedAt": "2026-08-07T16:02:34.000Z",
           "tags": ["bitmasks", "dp", "graphs", "math", "number theory"]
@@ -6122,7 +6123,7 @@
           "title": "Hypercarp and Interdimensional Jumps (2253D)",
           "category": "binary search",
           "language": "C++20",
-          "difficulty": "1800",
+          "difficulty": "1900",
           "url": "https://codeforces.com/contest/2253/problem/D",
           "solvedAt": "2026-08-07T15:46:53.000Z",
           "tags": ["binary search", "brute force", "geometry", "greedy", "implementation", "math"]
@@ -6715,7 +6716,7 @@
     "leetcode": {
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
-      "ranking": 1105190,
+      "ranking": 1105724,
       "totalSolved": 165,
       "easySolved": 66,
       "mediumSolved": 78,
@@ -8645,7 +8646,7 @@
       "category": "bitmasks",
       "tags": ["bitmasks", "brute force", "dfs and similar", "dp"],
       "language": "C++23",
-      "difficulty": "1700",
+      "difficulty": "1800",
       "url": "https://codeforces.com/contest/2294/problem/D",
       "solvedAt": "2026-12-05T16:24:50.000Z"
     },
@@ -12408,7 +12409,7 @@
       "title": "How Long Until Nothing Remains? (2256F)",
       "category": "binary search",
       "language": "C++20",
-      "difficulty": "2300",
+      "difficulty": "2400",
       "url": "https://codeforces.com/contest/2256/problem/F",
       "solvedAt": "2026-08-09T16:05:45.000Z",
       "tags": ["binary search", "bitmasks", "greedy", "math"]
@@ -12485,7 +12486,7 @@
       "title": "4-beauty (2253F)",
       "category": "bitmasks",
       "language": "C++20",
-      "difficulty": "2600",
+      "difficulty": "2700",
       "url": "https://codeforces.com/contest/2253/problem/F",
       "solvedAt": "2026-08-07T16:02:34.000Z",
       "tags": ["bitmasks", "dp", "graphs", "math", "number theory"]
@@ -12496,7 +12497,7 @@
       "title": "Hypercarp and Interdimensional Jumps (2253D)",
       "category": "binary search",
       "language": "C++20",
-      "difficulty": "1800",
+      "difficulty": "1900",
       "url": "https://codeforces.com/contest/2253/problem/D",
       "solvedAt": "2026-08-07T15:46:53.000Z",
       "tags": ["binary search", "brute force", "geometry", "greedy", "implementation", "math"]
