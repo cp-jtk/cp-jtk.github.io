@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-02T03:58:57.155Z",
+    "updatedAt": "2027-01-02T12:47:17.677Z",
     "version": "1",
     "studentNim": "241511002",
     "handles": {
@@ -6716,7 +6716,7 @@
     "leetcode": {
       "handle": "fsaree",
       "url": "https://leetcode.com/u/fsaree",
-      "ranking": 1106119,
+      "ranking": 1106666,
       "totalSolved": 165,
       "easySolved": 66,
       "mediumSolved": 78,
